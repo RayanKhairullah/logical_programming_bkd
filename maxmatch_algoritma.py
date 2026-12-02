@@ -27,7 +27,7 @@ def maxmatch(sentence: str, dictionary: set[str] = VALID_WORDS) -> list[str]:
             candidate = text[i:j]
             if candidate in dictionary:
                 matched = candidate
-
+                break
 
         if matched:
             words.append(matched)
